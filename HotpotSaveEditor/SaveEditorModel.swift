@@ -6,6 +6,12 @@ struct EditField: Identifiable, Hashable {
     let key: String; let title: String; let detail: String
     var id: String { key }
 }
+struct GourmetJourneyField: Identifiable, Hashable {
+    let key: String
+    let title: String
+    let detail: String
+    var id: String { key }
+}
 struct EditableRow: Identifiable, Hashable {
     let id = UUID()
     var identifier: String
@@ -84,6 +90,25 @@ final class SaveEditorModel: ObservableObject {
     let minigameFields: [EditField] = [
         .init(key: "crawFishCoin", title: "Xu tôm hùm (Câu cá)", detail: "Tiền tệ câu cá tôm hùm"), .init(key: "baitNum", title: "Mồi câu tôm hùm", detail: "Số mồi câu hiện có"), .init(key: "fireflyCoin", title: "Xu đom đóm", detail: "Tiền tệ sự kiện đom đóm"), .init(key: "worldCup22Score", title: "Điểm World Cup", detail: "Điểm sự kiện World Cup"), .init(key: "stackTower22Score", title: "Điểm xếp tháp", detail: "Điểm trò chơi xếp tháp"), .init(key: "scoreXmas23", title: "Điểm Giáng Sinh", detail: "Điểm sự kiện Giáng Sinh"), .init(key: "thanksGivingIntegral", title: "Điểm Lễ Tạ Ơn", detail: "Điểm sự kiện Lễ Tạ Ơn"), .init(key: "dragonScore", title: "Điểm sự kiện Rồng", detail: "Điểm sự kiện Rồng"), .init(key: "dragonEggPoint", title: "Điểm trứng Rồng", detail: "Điểm đổi trứng Rồng"), .init(key: "arcadeIntegral", title: "Xu Arcade (Máy xèng)", detail: "Tiền tệ máy xèng"), .init(key: "capsuleToysCoin", title: "Xu gắp thú", detail: "Tiền tệ gắp thú")]
     let shopFields: [EditField] = [.init(key: "vipPoint", title: "Điểm VIP", detail: "vipPoint"), .init(key: "shopSkinCoin", title: "Xu thời trang", detail: "shopSkinCoin"), .init(key: "shopFoodCoin", title: "Xu thức ăn", detail: "shopFoodCoin"), .init(key: "shopFruitSlotsScore", title: "Điểm máy xèng trái cây", detail: "shopFruitSlotsScore")]
+    let gourmetResourceFields: [GourmetJourneyField] = [
+        .init(key: "咖喱粉", title: "Bột cà ri", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "红杉木", title: "Gỗ đỏ", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "竹节", title: "Đốt tre", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "原木", title: "Gỗ nguyên", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "蓝图", title: "Bản vẽ", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "岩盐", title: "Muối đá", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "食谱", title: "Công thức", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "辣椒粉", title: "Bột ớt", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "食册", title: "Sổ món ăn", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "卷轴", title: "Cuộn giấy", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "香港蓝图", title: "Bản vẽ Hồng Kông", detail: "Tài nguyên Hành trình sành ăn"),
+        .init(key: "香港食册", title: "Sổ món ăn Hồng Kông", detail: "Tài nguyên Hành trình sành ăn")
+    ]
+    let gourmetPlistFields: [GourmetJourneyField] = [
+        .init(key: "monopoly_auto_mode", title: "Chế độ tự động", detail: "Chế độ tự động của Hành trình"),
+        .init(key: "monopoly_auto_remain", title: "Lượt tự động còn lại", detail: "Số lượt/hành động tự động còn lại"),
+        .init(key: "monopoly_exchange_count", title: "Lượt đổi cửa hàng", detail: "Số lượt đổi trong cửa hàng")
+    ]
 
     func importPlist(from url: URL) {
         do {
@@ -144,6 +169,42 @@ final class SaveEditorModel: ObservableObject {
         if values.isEmpty { values = [.object(["EndTime": .number(date.timeIntervalSince1970)])] }
         else { var first = values[0].objectValue ?? [:]; first["EndTime"] = .number(date.timeIntervalSince1970); values[0] = .object(first) }
         wrapper["values"] = .array(values); player[key] = .object(wrapper); persist()
+    }
+
+    func gourmetResourceValue(for key: String) -> String {
+        let map = player["monopolyCoinMap"]?.objectValue ?? [:]
+        let keys = map["keys"]?.arrayValue ?? []
+        let values = map["values"]?.arrayValue ?? []
+        guard let index = keys.firstIndex(where: { string($0) == key }), values.indices.contains(index) else { return "0" }
+        return string(values[index])
+    }
+    func gourmetPlistValue(for key: String) -> String {
+        if let number = sourcePlist[key] as? NSNumber { return String(number.intValue) }
+        if let number = sourcePlist[key] as? Int { return String(number) }
+        if let text = sourcePlist[key] as? String { return text }
+        return "0"
+    }
+    func saveGourmetJourney(resources: [String: String], plistSettings: [String: String]) {
+        guard ensureLoaded() else { return }
+        var parsedResources: [String: JSONValue] = [:]
+        var parsedSettings: [String: Int] = [:]
+        for field in gourmetResourceFields {
+            let raw = resources[field.key]?.trimmingCharacters(in: .whitespacesAndNewlines) ?? "0"
+            guard let value = Int(raw), value >= 0 else { errorMessage = "\(field.title) phải là số nguyên không âm."; return }
+            parsedResources[field.key] = .number(Double(value))
+        }
+        for field in gourmetPlistFields {
+            let raw = plistSettings[field.key]?.trimmingCharacters(in: .whitespacesAndNewlines) ?? "0"
+            guard let value = Int(raw), value >= 0 else { errorMessage = "\(field.title) phải là số nguyên không âm."; return }
+            parsedSettings[field.key] = value
+        }
+        for (key, value) in parsedResources {
+            upsertKeyedValue(on: &player, mapKey: "monopolyCoinMap", id: key, value: value)
+            upsertKeyedValue(on: &backup, mapKey: "monopolyCoinMap", id: key, value: value)
+        }
+        for (key, value) in parsedSettings { sourcePlist[key] = value }
+        persist()
+        infoMessage = "Đã lưu 12 tài nguyên và 3 thiết lập Hành trình sành ăn."
     }
 
     func manualRows(_ area: ManualArea) -> [EditableRow] {
@@ -337,6 +398,23 @@ final class SaveEditorModel: ObservableObject {
     private func completeTasks(_ key: String) -> Int { guard var tasks = player[key]?.arrayValue else { return 0 }; for i in tasks.indices { var task = tasks[i].objectValue ?? [:]; let target = max(task["task_count"]?.numberValue ?? 0, 1); if (task["completeNum"]?.numberValue ?? 0) < target { task["completeNum"] = .number(target) }; tasks[i] = .object(task) }; player[key] = .array(tasks); return tasks.count }
     private func keyedValues(_ key: String) -> [(Int, String, JSONValue)] { guard let object = player[key]?.objectValue, let keys = object["keys"]?.arrayValue, let values = object["values"]?.arrayValue else { return [] }; return zip(keys.indices, zip(keys, values)).map { ($0.0, string($0.1.0), $0.1.1) } }
     private func setKeyedValue(_ key: String, id: String, value: JSONValue) { guard var object = player[key]?.objectValue, let keys = object["keys"]?.arrayValue, var values = object["values"]?.arrayValue, let index = keys.firstIndex(where: { string($0) == id }), values.indices.contains(index) else { return }; values[index] = value; object["values"] = .array(values); player[key] = .object(object) }
+    private func upsertKeyedValue(on document: inout JSONValue, mapKey: String, id: String, value: JSONValue) {
+        var root = document.objectValue ?? [:]
+        var map = root[mapKey]?.objectValue ?? [:]
+        var keys = map["keys"]?.arrayValue ?? []
+        var values = map["values"]?.arrayValue ?? []
+        if let index = keys.firstIndex(where: { string($0) == id }) {
+            while values.count <= index { values.append(.number(0)) }
+            values[index] = value
+        } else {
+            keys.append(.string(id))
+            values.append(value)
+        }
+        map["keys"] = .array(keys)
+        map["values"] = .array(values)
+        root[mapKey] = .object(map)
+        document = .object(root)
+    }
     private func setAllKeyedValues(_ key: String, value: JSONValue) { guard var object = player[key]?.objectValue, let values = object["values"]?.arrayValue else { return }; object["values"] = .array(values.map { _ in value }); player[key] = .object(object) }
     private func recursiveUnlock(_ value: inout JSONValue) { switch value { case .object(var object): for key in object.keys { if ["isBought", "hasPurchased", "isUnlock", "isPremium", "IsUnlcked"].contains(key) { object[key] = .bool(true) } else if var child = object[key] { recursiveUnlock(&child); object[key] = child } }; value = .object(object); case .array(var array): for i in array.indices { recursiveUnlock(&array[i]) }; value = .array(array); default: break } }
     private func string(_ value: JSONValue?) -> String { guard let value else { return "" }; switch value { case .number(let x): return x.rounded() == x ? String(Int64(x)) : String(x); case .string(let x): return x; case .bool(let x): return x ? "true" : "false"; default: return "" } }

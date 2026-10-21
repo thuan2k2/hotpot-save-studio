@@ -157,7 +157,7 @@ struct ContentView: View {
                 StudioSectionTitle("Công cụ chính")
                 StudioCard { StudioLinks([("crown", "VIP & thẻ tháng", "Gia hạn thẻ tháng thêm 30 ngày", AnyView(AdvancedView())), ("square.and.pencil", "Chỉnh sửa từng mục", "Cơ sở, món ăn, khách hàng và túi đồ", AnyView(ManualEditorView()))]) }
                 StudioSectionTitle("Nội dung game")
-                StudioCard { StudioLinks([("cat", "Mèo Thần Tài", "Phần thưởng và lịch sử tương tác", AnyView(LuckyCatView())), ("gamecontroller", "Sự kiện & trò chơi nhỏ", "Điểm và tiền tệ sự kiện", AnyView(MinigameView())), ("storefront", "Cửa hàng & VIP", "Điểm VIP, thẻ tháng và tiền tệ cửa hàng", AnyView(ShopVIPView())), ("ticket", "Thẻ mùa giải", "Xu đào lỗ, cấp độ và thử thách", AnyView(GatePassView())), ("gift", "Quà sự kiện", "Đánh dấu nhận các phần thưởng hiện có", AnyView(EventRewardsView()))]) }
+                StudioCard { StudioLinks([("cat", "Mèo Thần Tài", "Phần thưởng và lịch sử tương tác", AnyView(LuckyCatView())), ("gamecontroller", "Sự kiện & trò chơi nhỏ", "Điểm và tiền tệ sự kiện", AnyView(MinigameView())), ("map", "Hành trình sành ăn", "Tài nguyên, tự động và lượt đổi cửa hàng", AnyView(GourmetJourneyView())), ("storefront", "Cửa hàng & VIP", "Điểm VIP, thẻ tháng và tiền tệ cửa hàng", AnyView(ShopVIPView())), ("ticket", "Thẻ mùa giải", "Xu đào lỗ, cấp độ và thử thách", AnyView(GatePassView())), ("gift", "Quà sự kiện", "Đánh dấu nhận các phần thưởng hiện có", AnyView(EventRewardsView()))]) }
             }.padding(.horizontal, 16).padding(.top, 8).padding(.bottom, 96)
         }.background(Color(uiColor: .systemBackground)).toolbar(.hidden, for: .navigationBar)
     }
@@ -366,6 +366,82 @@ private struct MinigameView: View {
                     .disabled(!editor.isLoaded)
             }
         }
+    }
+}
+private struct GourmetJourneyView: View {
+    @EnvironmentObject var editor: SaveEditorModel
+    @State private var resources: [String: String] = [:]
+    @State private var plistSettings: [String: String] = [:]
+
+    private func loadValues() {
+        resources = Dictionary(uniqueKeysWithValues: editor.gourmetResourceFields.map { ($0.key, editor.gourmetResourceValue(for: $0.key)) })
+        plistSettings = Dictionary(uniqueKeysWithValues: editor.gourmetPlistFields.map { ($0.key, editor.gourmetPlistValue(for: $0.key)) })
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                Text("Hành trình sành ăn").font(.title3.weight(.bold))
+                Text("Chỉnh tài nguyên Monopoly, chế độ tự động và lượt đổi cửa hàng. Mọi giá trị phải là số nguyên không âm.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                if !editor.isLoaded {
+                    MissingDataView()
+                } else {
+                    StudioSectionTitle("Tài nguyên Hành trình")
+                    StudioCard {
+                        ForEach(editor.gourmetResourceFields.indices, id: \.self) { index in
+                            let field = editor.gourmetResourceFields[index]
+                            GourmetJourneyValueRow(field: field, value: Binding(get: { resources[field.key] ?? "0" }, set: { resources[field.key] = $0 }))
+                            if index < editor.gourmetResourceFields.count - 1 { Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16) }
+                        }
+                    }
+                    StudioSectionTitle("Thiết lập tự động")
+                    StudioCard {
+                        ForEach(editor.gourmetPlistFields.indices, id: \.self) { index in
+                            let field = editor.gourmetPlistFields[index]
+                            GourmetJourneyValueRow(field: field, value: Binding(get: { plistSettings[field.key] ?? "0" }, set: { plistSettings[field.key] = $0 }))
+                            if index < editor.gourmetPlistFields.count - 1 { Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16) }
+                        }
+                    }
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+            .padding(.bottom, 112)
+        }
+        .background(Color(uiColor: .systemBackground))
+        .navigationTitle("Hành trình sành ăn")
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button("Lưu") { editor.saveGourmetJourney(resources: resources, plistSettings: plistSettings) }
+                    .disabled(!editor.isLoaded)
+            }
+        }
+        .onAppear(perform: loadValues)
+    }
+}
+private struct GourmetJourneyValueRow: View {
+    let field: GourmetJourneyField
+    @Binding var value: String
+    var body: some View {
+        HStack(alignment: .center, spacing: 12) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(field.title).font(.subheadline.weight(.medium)).foregroundStyle(.primary)
+                Text(field.detail).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            TextField("0", text: $value)
+                .keyboardType(.numbersAndPunctuation)
+                .multilineTextAlignment(.trailing)
+                .font(.subheadline.monospacedDigit())
+                .frame(width: 122)
+                .padding(.horizontal, 10)
+                .padding(.vertical, 9)
+                .background(Color.primary.opacity(0.10), in: .rect(cornerRadius: 10))
+        }
+        .padding(.horizontal, 16)
+        .padding(.vertical, 9)
     }
 }
 private struct ShopVIPView: View { @EnvironmentObject var editor: SaveEditorModel; var body: some View { Form { Section("Đặc quyền VIP & thẻ tháng") { ForEach(editor.shopFields.prefix(1)) { DetailedValueField(field: $0) }; DatePicker("Hạn thẻ tháng thường", selection: Binding(get: { editor.cardEndDate(superCard: false) }, set: { editor.setCardEndDate($0, superCard: false) })); DatePicker("Hạn thẻ tháng cao cấp", selection: Binding(get: { editor.cardEndDate(superCard: true) }, set: { editor.setCardEndDate($0, superCard: true) })) }; Section("Tiền tệ cửa hàng đặc biệt") { ForEach(editor.shopFields.dropFirst()) { DetailedValueField(field: $0) } } }.navigationTitle("Cửa hàng & VIP").toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Lưu") { editor.infoMessage = "Đã lưu dữ liệu cửa hàng và VIP." } } } } }
