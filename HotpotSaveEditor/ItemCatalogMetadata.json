@@ -1,0 +1,1297 @@
+{
+  "0": {
+    "type": 2,
+    "isUseful": true
+  },
+  "1": {
+    "type": 3,
+    "description": "Đồ chơi Ultraman mà các bé yêu thích."
+  },
+  "2": {
+    "type": 3,
+    "description": "Đồ chơi Ultraman mà các bé yêu thích, món quà đầu tiên được mua bằng tiền lì xì tích cóp dịp tết."
+  },
+  "3": {
+    "type": 3,
+    "description": "Đĩa hát được phát hành nhiều năm trước, còn được bọc lại bằng màng bảo vệ, trông vẫn còn mới tinh."
+  },
+  "4": {
+    "type": 3,
+    "description": "Tuy không phải là một đĩa hát có giá trị, nhưng lại là ca sĩ tôi yêu thích nhất nên tôi rất trân trọng."
+  },
+  "5": {
+    "type": 3,
+    "description": "Quả óc chó chơi thời gian dài, màu sắc và vỏ ngoài thực sự rất đẹp."
+  },
+  "6": {
+    "type": 3,
+    "description": "Tôi nghe nói rằng chơi với quả óc chó có thể ngăn ngừa và điều trị bệnh Alzheimer, sau khi có tuổi tôi cũng dần tin điều đó."
+  },
+  "7": {
+    "type": 3,
+    "description": "Thẻ trao đổi rất phổ biến trong đám trẻ con. Cái thẻ này hình như cũng không phải hiếm lắm."
+  },
+  "8": {
+    "type": 3,
+    "description": "Tuy rằng thẻ không phải là đồ hiếm, nhưng là đổi cho bạn thân của mình, thì thật lòng muốn cả đời này làm bạn."
+  },
+  "9": {
+    "type": 3,
+    "description": "Sao lại mang mạt chược theo bên mình được? Em bé ngoan đừng có học theo nhé."
+  },
+  "10": {
+    "type": 3,
+    "description": "Một mình thật sự rất cô đơn, chơi mạt chược chẳng qua là vì muốn có người bên cạnh thôi..."
+  },
+  "11": {
+    "type": 3,
+    "description": "Những bông hoa bất tử trong sáng, dường như có thể lưu giữ mãi mãi tình yêu mong manh..."
+  },
+  "12": {
+    "type": 3,
+    "description": "Cầm nhành hoa hồng trong tay như thế này đi, rồi vò nát trong bàn tay cùng với những nhung nhớ giản đơn nhất."
+  },
+  "13": {
+    "type": 3,
+    "description": "Cuốn sổ siêu dày vậy mà đã viết kín hết cả rồi ... Nếu nhìn kỹ, hóa ra lại toàn là đồ ăn!"
+  },
+  "14": {
+    "type": 3,
+    "description": "Ăn hết tất cả các món ngon từ Bắc vào Nam, món ngon số một trong lòng vẫn là món thịt kho tàu bố làm cho khi về nhà."
+  },
+  "15": {
+    "type": 3,
+    "description": "Giày thể thao thời trang, là kiểu dáng cực kỳ phổ biến trong giới trẻ."
+  },
+  "16": {
+    "type": 3,
+    "description": "Đôi giày thể thao săn bao lâu tôi mới mua được, lúc nhận hàng lại không biết vì sao mình lại ngu muội mà mua thứ này."
+  },
+  "17": {
+    "type": 3,
+    "description": "Chiếc xe khó khăn lắm mới mua được, ngay cả chìa khóa xe cũng được giữ gìn cẩn thận, sao vất vả quá..."
+  },
+  "18": {
+    "type": 3,
+    "description": "Chìa khóa xe dường như tiết lộ chủ nhân là người không tầm thường đâu, nhưng mà cũng chẳng ăn nhiều hơn người thường hai bữa lẩu được."
+  },
+  "19": {
+    "type": 3,
+    "description": "Máy chơi game hoài cổ, mặc dù đã lỗi thời rồi nhưng vẫn cứ chần chừ mãi không vứt bỏ."
+  },
+  "20": {
+    "type": 3,
+    "description": "Máy chủ hiện đại hợp thời nhất, lão Nhậm chính là bá chủ thế giới đây!!"
+  },
+  "21": {
+    "type": 3,
+    "description": "Đôi giày da được chùi sáng loáng, chứng tỏ chủ nhân rất chăm chút cho chúng."
+  },
+  "22": {
+    "type": 3,
+    "description": "Đôi giày da được chùi sáng loáng, chứng tỏ chủ nhân rất chăm chút cho chúng."
+  },
+  "23": {
+    "type": 3,
+    "description": "Bánh bao mới ra lò, cắn một miếng mà nước bắn tung toé. Dường như có thể kích hoạt cảm hứng nâng cấp đồ ăn vặt."
+  },
+  "24": {
+    "type": 3,
+    "description": "Súp lơ xanh tươi, vị giòn rất đã. Dường như trở thành nguồn cảm hứng để nâng cấp các món ăn chay."
+  },
+  "25": {
+    "type": 3,
+    "description": "Thơm quá .. thơm quá! Thơm quá! ! Nước lẩu như thế này nhất định sẽ khơi dậy cảm hứng nâng cấp nước lẩu lên tầm cao mới."
+  },
+  "26": {
+    "type": 3,
+    "description": "Chân gà thơm phưng phức, khiến người ta nuốt nước miếng ừng ực, dường như có thể khơi dậy cảm hứng nâng cấp món mặn."
+  },
+  "27": {
+    "type": 3,
+    "description": "Những con cá mới đánh bắt, vẫn còn nguyên mùi của biển cả, dường như có thể khơi dậy cảm hứng nâng cấp món tươi sống."
+  },
+  "28": {
+    "type": 3
+  },
+  "29": {
+    "type": 3,
+    "description": "Giảm 12 kinh nghiệm, giảm 8 cái"
+  },
+  "30": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +100",
+    "isUseful": true
+  },
+  "31": {
+    "type": 3,
+    "description": "Nhấp để nhận kim cương +1",
+    "isUseful": true
+  },
+  "32": {
+    "type": 3
+  },
+  "33": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +1",
+    "isUseful": true
+  },
+  "34": {
+    "type": 3,
+    "description": "Điều này có thể sử dụng cỏ bốn lá để đổi vật phẩm và món ăn mới trong giao diện phát triển~",
+    "isUseful": true
+  },
+  "35": {
+    "type": 3,
+    "description": "Những chiếc bật lửa rẻ tiền có thể thấy ở khắp mọi nơi, thường được đặt cạnh quầy thu ngân của các quán vỉa hè."
+  },
+  "36": {
+    "type": 3,
+    "description": "Khác với các loại bật lửa rẻ tiền, có thể tự hút dầu và sử dụng lâu dài hơn, là vật dụng cần có của những gã nghiện thuốc lá lịch lãm."
+  },
+  "37": {
+    "type": 3,
+    "description": "Tai nghe có thể sử dụng mà không cần dây, nhưng vì quá nhỏ nên chúng rất dễ bị thất lạc."
+  },
+  "38": {
+    "type": 3,
+    "description": "Tai nghe Bluetooth chụp tai truyền thống được cho là có khả năng cách âm và giảm tiếng ồn vào loại bậc nhất."
+  },
+  "39": {
+    "type": 3,
+    "description": "Chiếc gương nhựa hồng phấn, cực kỳ với các cô nàng điệu đàng đó nhé."
+  },
+  "40": {
+    "type": 3,
+    "description": "Chiếc gương có viền dát vàng tinh xảo, trông như gu thẩm mỹ từ thời bà nội vậy."
+  },
+  "41": {
+    "type": 3,
+    "description": "Hộp bí ẩn màu hồng dễ thương, nói đi cũng phải nói lại cái thứ này không phải là hàng giả thật à..."
+  },
+  "42": {
+    "type": 3,
+    "description": "Hộp bí ẩn đáng yêu để cây xương rồng, kiểu dáng sao trông khác so với mẫu trên thị trường..."
+  },
+  "43": {
+    "type": 3,
+    "description": "Ví tiền bằng da bò màu hồng, mẫu này hồi trước bán với giá khá cao."
+  },
+  "44": {
+    "type": 3,
+    "description": "Ví tiền có khóa kim loại cao cấp, hình như là mẫu bán chạy một thời."
+  },
+  "45": {
+    "type": 3,
+    "description": "Một chiếc quạt gấp có viết chữ Thực bằng bút lông, chữ này hình như do chính tay chủ quán viết lên."
+  },
+  "46": {
+    "type": 3,
+    "description": "Một chiếc quạt gấp tinh xảo, được bán như một món đồ công nghệ ở nhiều điểm tham quan khác nhau."
+  },
+  "47": {
+    "type": 3,
+    "description": "Thế hệ điện thoại thông minh đầu tiên, lớp vỏ màu xanh được bảo vệ rất tốt."
+  },
+  "48": {
+    "type": 3,
+    "description": "Điện thoại thông minh đời mới nhất, được bảo vệ cẩn thận bằng một chiếc ốp."
+  },
+  "49": {
+    "type": 3,
+    "description": "Găng tay lót lông màu trơn kinh qua mưa gió, dù rất cũ rồi nhưng hiệu quả giữ nhiệt vẫn cứ là đỉnh."
+  },
+  "50": {
+    "type": 3,
+    "description": "Găng tay thêu hoa hợp thời trang, vừa mang tính trang trí vừa thiết thực, có thể thấy rằng đây là sản phảm được phụ nữ mọi lứa tuổi yêu thích."
+  },
+  "51": {
+    "type": 3,
+    "description": "Búp bê cá mà tiểu Vương thích đến nỗi không bỏ xuống được, tuy trong hơi ngố nhưng rất đáng yêu, ngày nào cũng muốn sờ thì cũng dễ hiểu thôi."
+  },
+  "52": {
+    "type": 3,
+    "description": "Con búp bê cá có hình dài dạng kỳ lạ nhìn tựa cá heo... (mặc dù không giống chút nào)"
+  },
+  "53": {
+    "type": 3,
+    "description": "Chìa khoá đơn giản, kiểu chìa này bây giờ rất ít người còn dùng."
+  },
+  "54": {
+    "type": 3,
+    "description": "Chìa khóa cửa chống trộm thông thường, loại có thể mở được bằng chìa khoá vạn năng."
+  },
+  "55": {
+    "type": 3,
+    "description": "Hộp đựng đồ được làm bằng nhựa, vỏ rất giòn dễ vỡ."
+  },
+  "56": {
+    "type": 3,
+    "description": "Hộp đựng đồ nhựa cứng, thuận tiện lấy ra lấy vào nhưng khi dùng lại hơi bất tiện"
+  },
+  "57": {
+    "type": 3,
+    "description": "ko có ảnh"
+  },
+  "58": {
+    "type": 3,
+    "description": "Sau khi nhấp vào sử dụng, bạn có thể nhận được +1 bánh quy mỹ vị, có thể nâng cấp công nghệ chế biến món ăn."
+  },
+  "59": {
+    "type": 3,
+    "description": "ko có ảnh"
+  },
+  "60": {
+    "type": 3,
+    "description": "ko có ảnh"
+  },
+  "61": {
+    "type": 3,
+    "description": "Tổng hợp 1 cỏ bốn lá; sử dụng nó để đổi vật phẩm và món ăn mới trong giao diện phát triển~",
+    "isUseful": true
+  },
+  "62": {
+    "type": 3,
+    "description": "Máy nghe nhạc theo người chỉ cần bỏ CD vào là có thể bật nhạc, thời đại này mà vẫn tìm được món đồ này thật sự không dễ dàng."
+  },
+  "63": {
+    "type": 3,
+    "description": "Thiết bị đa phương tiện di động có khả năng phát video vô cùng thịnh hành 10 năm trước."
+  },
+  "64": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 50 kim cương."
+  },
+  "65": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 120 kim cương.",
+    "isUseful": true
+  },
+  "66": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 350 kim cương.",
+    "isUseful": true
+  },
+  "67": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 600 kim cương.",
+    "isUseful": true
+  },
+  "68": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 1200 kim cương.",
+    "isUseful": true
+  },
+  "69": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 2000 kim cương.",
+    "isUseful": true
+  },
+  "70": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +100",
+    "isUseful": true
+  },
+  "71": {
+    "type": 3,
+    "description": "Nhấp để nhận kim cương +1200",
+    "isUseful": true
+  },
+  "72": {
+    "type": 3,
+    "isUseful": true
+  },
+  "73": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +200",
+    "isUseful": true
+  },
+  "74": {
+    "type": 3,
+    "description": "Sau khi nhấp vào sử dụng, bạn có thể nhận được +100 bánh quy mỹ vị, có thể nâng cấp công nghệ chế biến món ăn.",
+    "isUseful": true
+  },
+  "75": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +88888",
+    "isUseful": true
+  },
+  "76": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +200000",
+    "isUseful": true
+  },
+  "77": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 200 kim cương.",
+    "isUseful": true
+  },
+  "78": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 240 kim cương.",
+    "isUseful": true
+  },
+  "79": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +80",
+    "isUseful": true
+  },
+  "80": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +100",
+    "isUseful": true
+  },
+  "81": {
+    "type": 3,
+    "description": "Sau khi nhấp vào sử dụng, bạn có thể nhận được +50 bánh quy mỹ vị, có thể nâng cấp công nghệ chế biến món ăn."
+  },
+  "82": {
+    "type": 3,
+    "description": "Nhấp để nhận cỏ bốn lá +120"
+  },
+  "83": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +100000"
+  },
+  "84": {
+    "type": 3,
+    "description": "Sau khi nhấp vào sử dụng, bạn có thể nhận được +80 bánh quy mỹ vị, có thể nâng cấp công nghệ chế biến món ăn."
+  },
+  "85": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 300 kim cương."
+  },
+  "86": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +120"
+  },
+  "87": {
+    "type": 3,
+    "description": "Xương gặm của Thiên Thiên – chắc chắn, dai và là món yêu thích nhất của bé!"
+  },
+  "88": {
+    "type": 3,
+    "description": "Xương thịt yêu thích của Thiên Thiên. Dùng trong kho để nhận phần thưởng ngẫu nhiên!"
+  },
+  "89": {
+    "type": 3,
+    "description": "Kẹo mút tròn pha hồng và tím, điểm chút xanh non trên đỉnh. Như xiên một chiếc cầu vồng nhỏ lên que."
+  },
+  "90": {
+    "type": 3,
+    "description": "Giấy gói cam sáng bọc chặt viên kẹo tròn, trông như một quả cam nhỏ."
+  },
+  "91": {
+    "type": 3
+  },
+  "92": {
+    "type": 3
+  },
+  "93": {
+    "type": 3
+  },
+  "94": {
+    "type": 3
+  },
+  "95": {
+    "type": 3
+  },
+  "96": {
+    "type": 3
+  },
+  "97": {
+    "type": 3
+  },
+  "98": {
+    "type": 3
+  },
+  "99": {
+    "type": 3
+  },
+  "100": {
+    "type": 3,
+    "description": "Tạo ra ngũ vị-chua, một loại cây yếu ớt phát triển tương đối chậm, hoa thơm màu trắng nở vào cuối mùa hè, rồi kết quả có vị chua như chanh."
+  },
+  "101": {
+    "type": 3,
+    "description": "Chanh màu xanh chua gắt, dùng để pha nước uống có công dụng giải khát."
+  },
+  "102": {
+    "type": 3,
+    "description": "Chanh màu vàng chua chua, vắt vài giọt vào món ăn sẽ cho ra một trải nghiệm khác biệt."
+  },
+  "103": {
+    "type": 3,
+    "description": "Quả Sơn Trà nho nhỏ đo đỏ, cắn một miếng thì chua hay ngọt?"
+  },
+  "104": {
+    "type": 3,
+    "description": "Thực vật có tên là me chua, là me có vị chua chát, loại thường được ăn thực tế có tên gọi là me ngọt..."
+  },
+  "105": {
+    "type": 3,
+    "description": "Quả Thanh Mai hình như chưa chín kỹ, cắn một miếng thì chua ê hết cả răng..."
+  },
+  "106": {
+    "type": 3,
+    "description": "Chiết suất tinh chất của nhiều vị chua khác nhau được. Chỉ cần ngửi một cái là đã thấy ê răng rồi ... 〒 ▽ 〒"
+  },
+  "107": {
+    "type": 3
+  },
+  "108": {
+    "type": 3
+  },
+  "109": {
+    "type": 3
+  },
+  "110": {
+    "type": 3
+  },
+  "111": {
+    "type": 3
+  },
+  "112": {
+    "type": 3
+  },
+  "113": {
+    "type": 3
+  },
+  "114": {
+    "type": 3
+  },
+  "115": {
+    "type": 3
+  },
+  "116": {
+    "type": 3
+  },
+  "117": {
+    "type": 3
+  },
+  "120": {
+    "type": 3,
+    "description": "Meo meo meo, meo meo"
+  },
+  "200": {
+    "type": 3,
+    "description": "Tao ra ngũ vị-ngọt, cây cỏ sinh trưởng lâu năm trên núi cao, trông giống như gậy trúc chính là rễ của nó có thể ép ra nước ngọt thanh."
+  },
+  "201": {
+    "type": 3,
+    "description": "Thực vật tạo ra vị ngọt, có lượng đường khá phong phú."
+  },
+  "202": {
+    "type": 3,
+    "description": "Đường nâu tinh luyện thô sơ chứa nhiều tạp chất, nhưng nó lại có một hương vị độc đáo."
+  },
+  "203": {
+    "type": 3,
+    "description": "Kẹo cứng trái cây chua ngọt tuy nói là chua ngọt nhưng thực chất chỉ có mỗi ngọt thôi."
+  },
+  "204": {
+    "type": 3,
+    "description": "Da mềm và giòn, cắn một miếng bên trong là kem mịn vị thanh và ngọt dịu."
+  },
+  "205": {
+    "type": 3,
+    "description": "Lớp kem đặc sánh với lớp bánh bông lan, độ ngọt vừa phải, xịn của nó đấy!"
+  },
+  "206": {
+    "type": 3,
+    "description": "Chiết xuất tinh hoa của nhiều vị ngọt khác nhau. Ôi cái vị ngọt tinh khiết này, thật hạnh phúc quá đi ..."
+  },
+  "300": {
+    "type": 3,
+    "description": "Tạo ra ngũ vị-đắng, cành cây thần bí, sau khi trồng vào đất thì trổ ra quả xanh vàng, ăn vào đắng chát vô cùng."
+  },
+  "301": {
+    "type": 3,
+    "description": "Mướp đắng tưởng như chỉ có vị đắng, nếu nếm kỹ sẽ thấy có mùi thơm nhẹ của cây cỏ."
+  },
+  "302": {
+    "type": 3,
+    "description": "Một miếng sô cô la đen, rốt cuộc là chua hay là đắng? Nếm kỹ hình như có vị đắng nhẹ ..."
+  },
+  "303": {
+    "type": 3,
+    "description": "Cà phê khi ngửi có vị thơm nồng, vị chát và chua nồng đậm trong vị đắng, trăm vị phức tạp."
+  },
+  "304": {
+    "type": 3,
+    "description": "Một nắm gia vị to. Có nấu chín kỹ thì vị đắng cũng không giảm đi chút nào."
+  },
+  "305": {
+    "type": 3,
+    "description": "Trà khổ đinh huyền thoại vốn chỉ có vị đắng mà ngửi thì lại thơm quá! Nếm thử thì ... thực sự chỉ có vị đắng thôi."
+  },
+  "306": {
+    "type": 3,
+    "description": "Tinh chất đắng chiết suất từ muôn vàn vị đắng khác nhau, chỉ cần ngửi thôi đã khiến tôi muốn khóc rồi ..."
+  },
+  "322": {
+    "type": 3,
+    "description": "Qua khỏi mùa lễ hội này sẽ không thể tìm thấy loại bánh quy đó nữa, truyền thuyết kể rằng nó đã nhảy ra khỏi lò và bỏ chạy. Lần này sẽ không còn những con cáo ranh mãnh nữa ..."
+  },
+  "323": {
+    "type": 3,
+    "description": "Qua khỏi mùa lễ hội này sẽ không thể tìm thấy loại kẹo đó nữa, tất cả mọi người đều yêu thích hương vị của nó."
+  },
+  "341": {
+    "type": 3,
+    "description": "Bánh cupcake thơm ngon. Phần trên được rắc dừa nạo và trang trí bằng kẹo hình trái tim."
+  },
+  "366": {
+    "type": 3,
+    "description": "Ngâm tôm hùm đất vào nước sốt cho thấm gia vị, có thể ăn nóng hoặc lạnh, vị cay nồng khó cưỡng."
+  },
+  "367": {
+    "type": 3,
+    "description": "Còn được gọi là tôm hùm Hu Dị, là một đồ ăn vặt cổ điển ở Hu Dị, Giang Tô. Nó được chế biến bằng phương pháp bí truyền với mười ba loại gia vị đặc biệt, hương vị rất phong phú và đa dạng."
+  },
+  "368": {
+    "type": 3,
+    "description": "Là món tôm hùm đất có vị được ưa chuộng nhất, cay nồng đủ vị, kết hợp với bia tươi mát lạnh thì rất sảng khoái, hương vị khó phai."
+  },
+  "369": {
+    "type": 3,
+    "description": "Tôm hùm đất tươi ngon kết hợp với tỏi bằm sẽ kích hoạt vị ngọt tự nhiên của hải sản, là sự bùng nổ hương vị."
+  },
+  "370": {
+    "type": 3,
+    "description": "Được nấu trong dầu ớt. Thịt tôm chắc và dai, thấm gia vị rất ngon. Vị cay vừa ăn, hương thơm đậm đà, là sự kết hợp hoàn hảo giữa thịt tươi và vị cay."
+  },
+  "371": {
+    "type": 3,
+    "description": "Tôm hùm đất thập cẩm, là sự kết hợp hương vị giữa chua ngọt và cay, mang đến một trải nghiệm vị giác đặc biệt."
+  },
+  "372": {
+    "type": 3,
+    "description": "Tôm hùm đất xào sẻn gai (tên một loại gia vị). Chế biến theo cách thông thường và thêm ít tiêu xanh, ăn vào có sẽ cảm nhận rõ hơn vị thơm của món ăn."
+  },
+  "373": {
+    "type": 3,
+    "description": "Lòng đỏ trứng muối khi ăn tạo cảm giác vui miệng, mềm và thơm ngon."
+  },
+  "374": {
+    "type": 3,
+    "description": "Chỉ chừa lại đuôi tôm bằng phương pháp đặc biệt, vị cay thuần tuý đặc biệt kết hợp với lá tía tô làm cho hương vị của món ăn thêm phần đặc sắc."
+  },
+  "375": {
+    "type": 3,
+    "description": "Tôm hùm đất hầm tiêu, vị tôm chua cay rất ngon miệng thích hợp ăn trong mùa hè nóng bức."
+  },
+  "376": {
+    "type": 3,
+    "description": "Tôm hùm đất hấp có vị tươi, ngon và vừa miệng, là phương pháp tối giản để giữ lại hương vị đặc trưng của chính tôm hùm."
+  },
+  "377": {
+    "type": 3,
+    "description": "Tôm hùm đất hấp rượu. Cách ăn này có từ lâu đời, thịt tôm mềm ngọt, hương thơm đậm đà."
+  },
+  "378": {
+    "type": 3,
+    "description": "Tôm hùm đất ướp lạnh, thịt tôm sau khi được ướp lạnh sẽ căng mọng và đàn hồi, hương vị rất sảng khoái."
+  },
+  "379": {
+    "type": 3,
+    "description": "Tôm hùm được nướng đến khi thơm, thịt mềm không khô, kết hợp với hoa tiêu tạo nên hương thơm đặc biệt, người người khó cưỡng lại."
+  },
+  "380": {
+    "type": 3,
+    "description": "Lớp vỏ tôm giòn rụm bao quanh lớp phô mai béo ngậy thơm ngon, cùng nước sốt cà ri tạo thêm một món ngon lạ miệng."
+  },
+  "400": {
+    "type": 3,
+    "description": "Tạo ra ngũ vị-cay, cây bán thân gỗ lâu năm với quả màu đỏ tươi bất bại, trông cực kỳ cay."
+  },
+  "401": {
+    "type": 3,
+    "description": "Được gọi là ớt, ấy vậy lại là ớt chuông chẳng cay chút nào."
+  },
+  "402": {
+    "type": 3,
+    "description": "Ớt Erjingtiao cay thơm vừa miệng, do là nguyên liệu chính của món tương Đậu Bản nên đã trở thành loài thực vật chủ chốt."
+  },
+  "403": {
+    "type": 3,
+    "description": "Ớt chỉ thiên mọc hướng lên trời, loài ớt phổ biến thông dụng, dù ở nơi đâu cũng rất được ưa chuộng."
+  },
+  "404": {
+    "type": 3,
+    "description": "Ớt cựa gà phổ biến ở Vân Nam, Quý Châu và Tứ Xuyên, có vị cay mà các loại ớt thông thường khác không thể sánh được."
+  },
+  "405": {
+    "type": 3,
+    "description": "Bột ớt được xay nhuyễn. Vị cay hỗn hợp do được nhiều loại ớt tạo thành, là gia vị vạn năng sử dụng được cho tất cả các món ăn."
+  },
+  "406": {
+    "type": 3,
+    "description": "Tinh hoa được chiết suất từ nhiều vị cay khác nhau. Cay quá, cay đến chảy cả nước mắt ..."
+  },
+  "451": {
+    "type": 3,
+    "description": "Rượu Đông Nhưỡng là một loại rượu ủ vào mùa đông được làm từ gạo nếp. Đun sôi, hầm, uống ngon hơn sau khi đun nóng. Chất rượu hài hòa, êm dịu, vào miệng êm ru."
+  },
+  "500": {
+    "type": 3,
+    "description": "Tạo ra ngũ vị-mặn, khoáng chất trong suốt óng ánh, các tinh thể kết tủa giống như bông tuyết, khi nếm sẽ có vị mặn."
+  },
+  "501": {
+    "type": 3,
+    "description": "Khối muối thô, vị mằn mặn."
+  },
+  "502": {
+    "type": 3,
+    "description": "Muối tinh tinh luyện, thứ gia vị nêm nếm quan trọng nhất. Dù có là gì chăng nữa chỉ cần thêm nó vào sẽ thành mỹ vị."
+  },
+  "503": {
+    "type": 3,
+    "description": "Thịt xông khói tẩm gia vị, được ướp ngập bởi một lớp muối dày, hương vị hoà quyện giữa muối và thịt."
+  },
+  "504": {
+    "type": 3,
+    "description": "Cá khô xông khói. Do có muối bổ trợ nên giữ lại được trọn vẹn hương vị biển, vị mặn thơm ngập tràn."
+  },
+  "505": {
+    "type": 3,
+    "description": "Trứng vịt muối. Lòng đỏ trứng xốp thơm, lòng trắng trứng dẻo và có vị mặn nhất."
+  },
+  "506": {
+    "type": 3,
+    "description": "Tinh hoa được chiết xuất từ những vị mặn khác nhau. Mặn quá, mặn quá! Nhưng mùi thơm này ..."
+  },
+  "600": {
+    "type": 3,
+    "description": "Được tạo thành từ 3 loại nguyên tố khác nhau, tồn tại nhiều nhất trong tự nhiên, vật thần bí tổng hợp gồm có cấu trúc phổ quát và chức năng thực vật."
+  },
+  "601": {
+    "type": 3,
+    "description": "Phần quan trọng cấu thành sự sống, tất cả các bộ phận quan trọng của cơ thể đều có sự tham gia của nó."
+  },
+  "602": {
+    "type": 3,
+    "description": "Chất dầu thần bí. Vật chất lưu trữ năng lượng và bộ phận cấu thành thể sinh vật."
+  },
+  "701": {
+    "type": 3,
+    "description": "Thơm quá .. thơm quá! Thơm quá! ! Nước lẩu như thế này nhất định sẽ khơi dậy cảm hứng nâng cấp nước lẩu lên tầm cao mới."
+  },
+  "702": {
+    "type": 3,
+    "description": "Chân gà thơm phưng phức, khiến người ta nuốt nước miếng ừng ực, dường như có thể khơi dậy cảm hứng nâng cấp món mặn."
+  },
+  "703": {
+    "type": 3,
+    "description": "Súp lơ xanh tươi, vị giòn rất đã. Dường như trở thành nguồn cảm hứng để nâng cấp các món ăn chay."
+  },
+  "704": {
+    "type": 3,
+    "description": "Những con cá mới đánh bắt, vẫn còn nguyên mùi của biển cả, dường như có thể khơi dậy cảm hứng nâng cấp món tươi sống."
+  },
+  "705": {
+    "type": 3,
+    "description": "Bánh bao mới ra lò, cắn một miếng mà nước bắn tung toé. Dường như có thể kích hoạt cảm hứng nâng cấp đồ ăn vặt."
+  },
+  "706": {
+    "type": 3,
+    "description": "Bánh bao mới ra lò, cắn một miếng mà nước bắn tung toé. Dường như có thể kích hoạt cảm hứng nâng cấp đồ ăn vặt."
+  },
+  "707": {
+    "type": 3,
+    "description": "Bánh bao mới ra lò, cắn một miếng mà nước bắn tung toé. Dường như có thể kích hoạt cảm hứng nâng cấp đồ ăn vặt."
+  },
+  "708": {
+    "type": 3,
+    "description": "Nhấp để nhận tiền +100"
+  },
+  "709": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 80 kim cương."
+  },
+  "710": {
+    "type": 3,
+    "description": "Nhấp để nhận ghi chép đào tạo nhân viên +20"
+  },
+  "711": {
+    "type": 3,
+    "description": "Sau khi nhấp vào sử dụng, bạn có thể nhận được +10 bánh quy mỹ vị, có thể nâng cấp công nghệ chế biến món ăn."
+  },
+  "712": {
+    "type": 3,
+    "description": "Sử dụng mã đổi quà để nhận được 100 kim cương."
+  },
+  "713": {
+    "type": 3,
+    "description": "Nhấp vào để sử dụng và nhận Nguyên tố (1) của món ăn +20"
+  },
+  "714": {
+    "type": 3,
+    "description": "Nhấp vào để sử dụng và nhận Nguyên tố (2) của món ăn +20"
+  },
+  "715": {
+    "type": 3,
+    "description": "Đá quý sáng lấp lánh có nhiều công dụng."
+  },
+  "716": {
+    "type": 3,
+    "description": "Năng lượng bí ẩn, dùng để sản xuất vật phẩm bằng máy tạo trong lối chơi đơn hàng."
+  },
+  "717": {
+    "type": 3,
+    "description": "Cỏ bốn lá may mắn, có thể đổi món ăn và đạo cụ ở phòng nghiên cứu."
+  },
+  "801": {
+    "type": 3,
+    "description": "Kích hoạt Thẻ Tháng Giá Trị để nhận quà tuyệt vời. Trong thời gian thẻ, nhận thưởng kim cương hàng ngày, tận hưởng đặc quyền offline và quyền lợi tổng hợp siêu cấp!"
+  },
+  "802": {
+    "type": 3,
+    "description": "Kích hoạt Thẻ Tháng Cao Cấp để nhận quà tuyệt vời. Trong thời gian thẻ, nhận thưởng kim cương hàng ngày, tận hưởng đặc quyền offline và quyền lợi trợ giúp trò chơi!"
+  },
+  "803": {
+    "type": 3,
+    "description": "Cá khô xông khói. Do có muối bổ trợ nên giữ lại được trọn vẹn hương vị biển, vị mặn thơm ngập tràn."
+  },
+  "901": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "902": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "903": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "904": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "905": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "906": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "907": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "908": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "909": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "910": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "911": {
+    "type": 3,
+    "description": "Có thể nhận thưởng sau khi nhập mã đổi thưởng."
+  },
+  "1001": {
+    "type": 3,
+    "description": "Xu may mắn từ vòng quay cửa hàng dường như có thể đổi được nhiều thứ hay ho."
+  },
+  "1002": {
+    "type": 3,
+    "description": "Có thể dùng để mua thiết bị nhà hàng hoặc các vật phẩm khác, nâng cấp món ăn, v.v."
+  },
+  "1015": {
+    "type": 3,
+    "description": "Tuyển tài tiến bão, may mắn đến."
+  },
+  "1092": {
+    "type": 3,
+    "description": "Đèn lồng lung linh, câu đố vui, người khôn thi đoán."
+  },
+  "1093": {
+    "type": 3,
+    "description": "Hương thơm tràn ngập không khí, ánh sáng vàng phản chiếu mặt trăng, hào quang tốt lành bao quanh."
+  },
+  "1094": {
+    "type": 3,
+    "description": "Thỏ Ngọc chào mời, cả quán ăn mừng, cảnh đoàn tụ hiện ra."
+  },
+  "1095": {
+    "type": 3,
+    "description": "Trăng mùa thu, nỗi nhớ nhà dâng trào, đêm tĩnh lặng gom kỷ niệm."
+  },
+  "1096": {
+    "type": 3,
+    "description": "May mắn luôn bên bạn, giữ an lành."
+  },
+  "2001": {
+    "type": 3,
+    "description": "Tiền tệ dùng để mua cơ sở vật chất, dụng cụ và các vật phẩm khác."
+  },
+  "2002": {
+    "type": 3,
+    "description": "Đá quý sáng lấp lánh có nhiều công dụng."
+  },
+  "2003": {
+    "type": 3,
+    "description": "Sử dụng bánh quy để nâng cấp món ăn."
+  },
+  "2004": {
+    "type": 3,
+    "description": "Sử dụng để tăng thuộc tính nhân viên, làm việc hiệu quả hơn."
+  },
+  "2005": {
+    "type": 3,
+    "description": "Cỏ bốn lá may mắn, có thể đổi món ăn và đạo cụ ở phòng nghiên cứu."
+  },
+  "2006": {
+    "type": 3,
+    "description": "Năng lượng bí ẩn, dùng để sản xuất vật phẩm bằng máy tạo trong lối chơi đơn hàng.",
+    "isUseful": true
+  },
+  "2007": {
+    "type": 3,
+    "description": "Nhận phần thưởng tương ứng khi đạt tiêu chí."
+  },
+  "2015": {
+    "type": 3,
+    "description": "Thời gian thu nhập ngoại tuyến tăng thêm 1 giờ."
+  },
+  "2016": {
+    "type": 3,
+    "description": "Tiêu hao lượt Chuẩn bị nhanh để hoàn thành Đơn hàng đặc biệt bằng một chạm với ít năng lượng hơn."
+  },
+  "2017": {
+    "type": 3,
+    "description": "Bỏ qua trò chơi và nhận ngay phần thưởng điểm tối đa cho phiên đó."
+  },
+  "2018": {
+    "type": 3,
+    "description": "Thời gian thu nhập ngoại tuyến tăng thêm 2 giờ."
+  },
+  "2019": {
+    "type": 3,
+    "description": "Sau khi mua, đăng nhập trong vòng 3 ngày để nhận phần thưởng. Gói được chia thành 3 cấp độ. Mua gói cấp đầu tiên mở khóa cấp tiếp theo để mua."
+  },
+  "2020": {
+    "type": 3,
+    "description": "Sau khi mua, đăng nhập trong vòng 3 ngày để nhận phần thưởng. Gói được chia thành 3 cấp độ. Mua gói cấp đầu tiên mở khóa cấp tiếp theo để mua."
+  },
+  "2021": {
+    "type": 3,
+    "description": "Sau khi mua, đăng nhập trong vòng 3 ngày để nhận phần thưởng. Gói được chia thành 3 cấp độ. Mua gói cấp đầu tiên mở khóa cấp tiếp theo để mua."
+  },
+  "2022": {
+    "type": 3,
+    "description": "Thu thập một bộ ba yếu tố để phát triển món ăn."
+  },
+  "2023": {
+    "type": 3,
+    "description": "Bạn có thể tham gia trò chơi Xúc Xắc Trung Thu bằng cách tiêu thụ phiếu Xúc Xắc Trung Thu."
+  },
+  "2024": {
+    "type": 3,
+    "description": "Đá quý sáng lấp lánh có nhiều công dụng."
+  },
+  "2025": {
+    "type": 3,
+    "description": "Đồ ăn ngẫu nhiên trong phần thưởng."
+  },
+  "2026": {
+    "type": 3,
+    "description": "Trang phục nhân viên ngẫu nhiên trong phần thưởng."
+  },
+  "2027": {
+    "type": 3,
+    "description": "Chọn và nhận một trang phục nhân viên."
+  },
+  "2028": {
+    "type": 3,
+    "description": "Mở hộp quà để chọn và nhận một vật phẩm, kèm theo một bộ đồng phục ngẫu nhiên của Dòng Champion."
+  },
+  "2029": {
+    "type": 3,
+    "description": "Mở hộp quà để chọn và nhận một vật phẩm, kèm theo một bộ đồng phục ngẫu nhiên của Dòng Phong Cách Quốc Gia."
+  },
+  "2030": {
+    "type": 3,
+    "description": "Mở hộp quà để chọn và nhận một vật phẩm, kèm theo một bộ đồng phục ngẫu nhiên của Bộ Bóng đá."
+  },
+  "2031": {
+    "type": 3,
+    "description": "Mở hộp quà để chọn và nhận một vật phẩm, kèm theo một bộ đồng phục ngẫu nhiên của Dòng Tôm Hùm."
+  },
+  "2032": {
+    "type": 3,
+    "description": "Trang phục nhân viên ngẫu nhiên trong phần thưởng."
+  },
+  "2033": {
+    "type": 3,
+    "description": "Trang phục nhân viên ngẫu nhiên trong phần thưởng."
+  },
+  "2034": {
+    "type": 3,
+    "description": "Trang phục nhân viên ngẫu nhiên trong phần thưởng."
+  },
+  "2035": {
+    "type": 3,
+    "description": "Trang phục nhân viên ngẫu nhiên trong phần thưởng."
+  },
+  "2036": {
+    "type": 3,
+    "description": "Mở khóa nhiều phần thưởng khi nhận được!"
+  },
+  "2037": {
+    "type": 3,
+    "description": "Mở khóa phần thưởng hào phóng và nhanh chóng tăng cấp!"
+  },
+  "2038": {
+    "type": 3,
+    "description": "Mở khóa ngay lập tức cấp độ cao nhất của thẻ! Làm chủ nghệ thuật lẩu!"
+  },
+  "2039": {
+    "type": 3,
+    "description": "Tích lũy kinh nghiệm để tăng cấp và mở khóa thêm phần thưởng!"
+  },
+  "2040": {
+    "type": 3,
+    "description": "Sử dụng phiếu giảm giá trượt băng để tham gia các thử thách và đổi quà tặng độc quyền!"
+  },
+  "2041": {
+    "type": 3,
+    "description": "Đồng tiền kho tàng kỳ diệu, sử dụng nó để tham gia 【Tìm kiếm vật kỳ diệu】 và xem bạn có thể thu hoạch được những kho tàng gì!"
+  },
+  "2042": {
+    "type": 3,
+    "description": "Đã nhận Chương Tre - Đường thành bậc thầy lẩu. Sự tinh thông và quyến rũ của Tre."
+  },
+  "2043": {
+    "type": 3,
+    "description": "Quả táo đỏ có băng tuyết đông cứng trên đó có thể được sử dụng để đổi lấy quần áo nhân viên và món ăn hạn chế trong sự kiện \"Lễ hội Băng tuyết\"."
+  },
+  "2044": {
+    "type": 3,
+    "description": "Đá băng lấp loáng ánh sáng trắng như tuyết có thể được sử dụng để đổi lấy cơ sở vật chất hạn chế trong sự kiện \"Lễ hội Băng tuyết\"."
+  },
+  "2045": {
+    "type": 3,
+    "description": "Đồng tiền trò chơi được nhận khi tham gia \"Hoạt động vui chơi trong vườn Tết Nguyên Đán\" là bằng chứng cho thấy là cao thủ trong các trò chơi nhỏ! Nó được sử dụng để đổi quà đặc biệt trong sự kiện."
+  },
+  "2046": {
+    "type": 3,
+    "description": "Được sử dụng để tham gia vào trò chơi nhỏ \"Đấu 食材 rối loạn\" trong \"Đêm hội đón Xuân Rắn Linh\""
+  },
+  "2047": {
+    "type": 3,
+    "description": "Được sử dụng để tham gia vào trò chơi nhỏ \"Tìm kho báu Rắn Linh\" trong \"Đêm hội đón Xuân Rắn Linh\""
+  },
+  "2048": {
+    "type": 3,
+    "description": "Được sử dụng để tham gia vào trò chơi nhỏ \"Tán phúc Con thú Tết\" trong \"Đêm hội đón Xuân Rắn Linh\""
+  },
+  "2049": {
+    "type": 3,
+    "description": "Sau khi mở, bạn có thể tự do chọn đồ vật bạn muốn."
+  },
+  "2050": {
+    "type": 3,
+    "description": "Bạn có thể nhận được một số lượng điểm bằng cách mua gói quà, v.v. Tích lũy điểm có thể mở khóa các phần thưởng hấp dẫn! Bạn có thể xem tại [Cửa hàng - Phần thưởng tích lũy]"
+  },
+  "2051": {
+    "type": 3,
+    "description": "Trong các hoạt động chơi nước, tưới nước cho mọi người tượng trưng cho sự chúc phúc, và những người bị tưới sẽ tặng bạn Ngôi sao Chúc phúc. Sử dụng chúng để đổi quà tặng phong phú tại quầy trao thưởng của sự kiện."
+  },
+  "2052": {
+    "type": 3,
+    "description": "Trong các hoạt động chơi nước, mọi người sẽ hái những cành hoa đẹp để tham gia vào ngày hội, tượng trưng cho những lời chúc tốt đẹp."
+  },
+  "2053": {
+    "type": 3,
+    "description": "Mở khóa qua \"Hành Trình Bậc Thầy Lẩu: Biển Bí Ẩn\". Bí mật umami bên trong."
+  },
+  "2054": {
+    "type": 3,
+    "description": "Mở khóa nhiều phần thưởng khi nhận được!"
+  },
+  "2055": {
+    "type": 3,
+    "description": "Mở khóa phần thưởng hào phóng và nhanh chóng tăng cấp!"
+  },
+  "2056": {
+    "type": 3,
+    "description": "Mở khóa ngay lập tức cấp độ cao nhất của thẻ! Làm chủ nghệ thuật lẩu!"
+  },
+  "2057": {
+    "type": 3,
+    "description": "Tích lũy kinh nghiệm để tăng cấp và mở khóa thêm phần thưởng!"
+  },
+  "2058": {
+    "type": 3,
+    "description": "Nước ngọt dưa hấu phiên bản mùa hè, truyền thuyết về năng lượng tươi mới."
+  },
+  "2059": {
+    "type": 3,
+    "description": "Tiền tệ dùng để đổi thưởng trong sự kiện Melon Splash. Mùi rất giống dưa hấu, nhưng thật sự không ăn được đâu."
+  },
+  "2060": {
+    "type": 3,
+    "description": "Nghe vỏ ốc triệu hồi~ Mang Ốc Vàng vào game ngay!"
+  },
+  "2061": {
+    "type": 3,
+    "description": "Đổi vỏ sò xinh lấy quà hấp dẫn nào!"
+  },
+  "2062": {
+    "type": 3,
+    "description": "Bên trong có các món theo chủ đề kỳ này"
+  },
+  "2063": {
+    "type": 3,
+    "description": "Bao gồm món ăn theo chủ đề kỳ này và chủ đề trượt tuyết"
+  },
+  "2064": {
+    "type": 3,
+    "description": "Bao gồm đồ uống theo chủ đề kỳ này"
+  },
+  "2065": {
+    "type": 3,
+    "description": "Chọn 1 trong 2 món từ Gói tiếp tế"
+  },
+  "2066": {
+    "type": 3,
+    "description": "Bạn có thể nhận được một số lượng điểm bằng cách mua gói quà, v.v. Tích lũy điểm có thể mở khóa các phần thưởng hấp dẫn! Bạn có thể xem tại [Cửa hàng - Phần thưởng tích lũy]"
+  },
+  "2067": {
+    "type": 3,
+    "description": "Nhà hàng lẩu đã quyên góp được 30.000 kim cương để mời Elfmelody bí ẩn tên là Beichen Star sáng tác nhạc nền độc quyền cho Trạm dàn nhạc Fantasy Music. Sau khi nhận được, bạn có thể bật trong phần “Cài đặt”."
+  },
+  "2068": {
+    "type": 3,
+    "description": "Đạt được trên hành trình Bậc thầy Lẩu: chương Fantasy Music."
+  },
+  "2069": {
+    "type": 3,
+    "description": "Mở khóa nhiều phần thưởng khi nhận được!"
+  },
+  "2070": {
+    "type": 3,
+    "description": "Mở khóa phần thưởng hào phóng và nhanh chóng tăng cấp!"
+  },
+  "2071": {
+    "type": 3,
+    "description": "Mở khóa ngay lập tức cấp độ cao nhất của thẻ! Làm chủ nghệ thuật lẩu!"
+  },
+  "2072": {
+    "type": 3,
+    "description": "Tích lũy kinh nghiệm để tăng cấp và mở khóa thêm phần thưởng!"
+  },
+  "2073": {
+    "type": 3,
+    "description": "Chip dùng để chơi “Bài Lẩu” – bắt đầu khoảng thời gian vui vẻ với khách thôi!"
+  },
+  "2074": {
+    "type": 3,
+    "description": "Phần thưởng từ các trận bài lẩu là bằng chứng bạn là cao thủ. Dùng để quay gacha trong sân hoặc mở khóa vật phẩm độc quyền!"
+  },
+  "2075": {
+    "type": 3,
+    "description": "Gói Ba Nguyên Tố"
+  },
+  "2076": {
+    "type": 3,
+    "description": "Bóng Nguyệt Quế và Ánh Sáng"
+  },
+  "2077": {
+    "type": 3,
+    "description": "Gói Chai Năm Vị"
+  },
+  "2078": {
+    "type": 3,
+    "description": "Buổi biểu diễn lặp lại múa sư tử"
+  },
+  "2079": {
+    "type": 3,
+    "description": "Món ăn giới hạn ngẫu nhiên (mới) *1"
+  },
+  "2080": {
+    "type": 3,
+    "description": "Gói Chai Năm Vị"
+  },
+  "2081": {
+    "type": 3,
+    "description": "Gói Ba Nguyên Tố"
+  },
+  "2082": {
+    "type": 3,
+    "description": "Tiền tệ dùng để mua cơ sở vật chất, dụng cụ và các vật phẩm khác."
+  },
+  "2083": {
+    "type": 3,
+    "description": "Sau khi mở, bạn có thể tự do chọn đồ vật bạn muốn."
+  },
+  "2084": {
+    "type": 3,
+    "description": "Bên trong có các món theo chủ đề kỳ này"
+  },
+  "2085": {
+    "type": 3,
+    "description": "Thu thập một bộ ba yếu tố để phát triển món ăn."
+  },
+  "2086": {
+    "type": 3,
+    "description": "Có nhiều món ăn Halloween, rất ngon."
+  },
+  "2087": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2088": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2089": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2090": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2091": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2092": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2093": {
+    "type": 3,
+    "description": "Đồ ăn ngẫu nhiên trong phần thưởng."
+  },
+  "2094": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2095": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2096": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2097": {
+    "type": 3,
+    "description": "Hộp quà cao cấp gồm trang phục Neon Cô Tô hoặc trang phục tùy chọn — chọn một"
+  },
+  "2098": {
+    "type": 3,
+    "description": "Có thể bỏ qua quảng cáo khó chịu để nhận thưởng trực tiếp"
+  },
+  "2099": {
+    "type": 3,
+    "description": "Có thể bỏ qua quảng cáo khó chịu để nhận thưởng trực tiếp"
+  },
+  "2100": {
+    "type": 3,
+    "description": "Có thể bỏ qua quảng cáo khó chịu để nhận thưởng trực tiếp"
+  },
+  "2101": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2102": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2103": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2104": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2105": {
+    "type": 3,
+    "description": "Gói phần thưởng phong phú – ưu đãi có hạn, đừng bỏ lỡ!"
+  },
+  "2106": {
+    "type": 3,
+    "description": "Có thể bỏ qua quảng cáo khó chịu để nhận thưởng trực tiếp"
+  },
+  "2108": {
+    "type": 3,
+    "description": "Mở hộp để chọn và nhận bộ vật phẩm lớn"
+  },
+  "2109": {
+    "type": 3,
+    "description": "…nhận bộ vật phẩm vừa"
+  },
+  "2110": {
+    "type": 3,
+    "description": "…nhận bộ vật phẩm nhỏ"
+  },
+  "2111": {
+    "type": 3,
+    "description": "Mang vào để nấu ăn ở Nhà bếp Suối nước nóng Mini nhé! Nghe đồn có chứa sức mạnh huyền bí từ một loài gặm nhấm nào đó đấy!"
+  },
+  "2112": {
+    "type": 3,
+    "description": "Phần thưởng khách hàng gửi lại sau khi dùng bữa tại bếp nhỏ mùa hè — chứng nhận đầu bếp xuất sắc!"
+  },
+  "2113": {
+    "type": 3,
+    "description": "…nhận bộ vật phẩm nhỏ"
+  },
+  "2114": {
+    "type": 3,
+    "description": "Mở ra để chọn và nhận một trong các Chai ngũ vị hương."
+  },
+  "2115": {
+    "type": 3,
+    "description": "Mở để chọn nhận 10 Ghi chú đào tạo hoặc Bánh quy ngon."
+  },
+  "2116": {
+    "type": 3,
+    "description": "Mở để chọn một Nguyên tố phát triển món ăn"
+  },
+  "2117": {
+    "type": 3,
+    "description": "Năng lượng bí ẩn, dùng để sản xuất vật phẩm bằng máy tạo trong lối chơi đơn hàng."
+  },
+  "2118": {
+    "type": 3,
+    "description": "Năng lượng bí ẩn, dùng để sản xuất vật phẩm bằng máy tạo trong lối chơi đơn hàng."
+  },
+  "2119": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2120": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2121": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2122": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2123": {
+    "type": 3,
+    "description": "Chứa nhiều nguồn lực phong phú và rất có ích"
+  },
+  "2140": {
+    "type": 3,
+    "description": "Xem trước quà tặng"
+  }
+}

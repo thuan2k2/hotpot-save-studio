@@ -28,16 +28,26 @@ struct ItemCatalogEntry: Identifiable, Hashable {
     var itemID: String
     var type: String
     var name: String
+    var description: String
+    var isUseful: Bool
 
-    init(itemID: String, type: String, name: String, isBuiltIn: Bool) {
+    init(itemID: String, type: String, name: String, description: String = "", isUseful: Bool = false, isBuiltIn: Bool) {
         self.itemID = itemID
         self.type = type
         self.name = name
+        self.description = description
+        self.isUseful = isUseful
         self.isBuiltIn = isBuiltIn
         allowsBuiltInNameEdit = isBuiltIn && name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 
     var allowsTypeEdit: Bool { name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+}
+
+struct BuiltInItemMetadata: Codable, Hashable {
+    let type: Int?
+    let description: String?
+    let isUseful: Bool?
 }
 enum ManualArea: String, CaseIterable, Identifiable {
     case facilities = "Cơ sở vật chất", foods = "Món ăn", customers = "Khách hàng", inventory = "Túi & vật phẩm"
@@ -61,6 +71,7 @@ final class SaveEditorModel: ObservableObject {
     @Published var appearance = "Hệ thống" { didSet { UserDefaults.standard.set(appearance, forKey: "studioAppearance") } }
     @Published private(set) var itemCatalog: [String: String] = [:]
     @Published private(set) var itemTypes: [String: String] = [:]
+    private var bundledItemMetadata: [String: BuiltInItemMetadata] = [:]
     private var sourcePlist: [String: Any] = [:]
     private var player: JSONValue = .object([:])
     private var backup: JSONValue = .object([:])
@@ -171,7 +182,15 @@ final class SaveEditorModel: ObservableObject {
     func taskRows(_ area: TaskArea) -> [EditableRow] { (player[area.key]?.arrayValue ?? []).map { let o = $0.objectValue ?? [:]; return .init(identifier: string(o["taskId"] ?? o["id"]), subtitle: area.rawValue, values: [string(o["completeNum"]), string(o["task_count"])]) } }
     func saveTaskRows(_ rows: [EditableRow], area: TaskArea) { mutateArrayAt(area.key) { i, item in item["completeNum"] = number(rows[safe: i]?.values[safe: 0]) }; persist(); infoMessage = "Đã lưu nhiệm vụ." }
     func maxTasks(_ area: TaskArea) { let count = completeTasks(area.key); persist(); infoMessage = "Đã hoàn thành \(count) nhiệm vụ." }
-    func luckyRewards() -> [EditableRow] { (player["luckyCatRewardItems"]?.arrayValue ?? []).map { let o = $0.objectValue ?? [:]; let itemID = string(o["itemId"]); return .init(identifier: itemID, subtitle: string(o["type"]), values: [string(o["num"]), itemName(for: itemID)]) } }
+    func luckyRewards() -> [EditableRow] {
+        (player["luckyCatRewardItems"]?.arrayValue ?? []).map {
+            let object = $0.objectValue ?? [:]
+            let itemID = string(object["itemId"])
+            let savedType = string(object["type"])
+            let type = bundledItemMetadata[itemID]?.type.map { String($0) } ?? (savedType.isEmpty ? itemType(for: itemID) : savedType)
+            return .init(identifier: itemID, subtitle: type, values: [string(object["num"]), itemName(for: itemID)])
+        }
+    }
     func saveLuckyRewards(_ rows: [EditableRow]) {
         player["luckyCatRewardItems"] = .array(rows.map { .object(["type": number($0.subtitle), "itemId": number($0.identifier), "num": number($0.values.first)]) })
         for row in rows {
@@ -188,6 +207,8 @@ final class SaveEditorModel: ObservableObject {
     }
     func itemName(for id: String) -> String { itemCatalog[id] ?? "" }
     func itemType(for id: String) -> String { itemTypes[id] ?? "3" }
+    func itemDescription(for id: String) -> String { bundledItemMetadata[id]?.description?.trimmingCharacters(in: .whitespacesAndNewlines) ?? "" }
+    func isUsefulItem(for id: String) -> Bool { bundledItemMetadata[id]?.isUseful ?? false }
     func canEditItemType(for id: String) -> Bool {
         itemName(for: id).trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
@@ -207,7 +228,16 @@ final class SaveEditorModel: ObservableObject {
     }
     func itemCatalogEntries() -> [ItemCatalogEntry] {
         itemCatalog
-            .map { ItemCatalogEntry(itemID: $0.key, type: itemType(for: $0.key), name: $0.value, isBuiltIn: (Int($0.key) ?? 3001) <= 3000) }
+            .map {
+                ItemCatalogEntry(
+                    itemID: $0.key,
+                    type: itemType(for: $0.key),
+                    name: $0.value,
+                    description: itemDescription(for: $0.key),
+                    isUseful: isUsefulItem(for: $0.key),
+                    isBuiltIn: (Int($0.key) ?? 3001) <= 3000
+                )
+            }
             .sorted { lhs, rhs in
                 let left = Int(lhs.itemID) ?? .max
                 let right = Int(rhs.itemID) ?? .max
@@ -284,7 +314,18 @@ final class SaveEditorModel: ObservableObject {
         if let url = Bundle.main.url(forResource: "ItemCatalog", withExtension: "json"), let data = try? Data(contentsOf: url), let bundled = try? JSONDecoder().decode([String: String].self, from: data) { catalog = bundled }
         if let saved = UserDefaults.standard.dictionary(forKey: "luckyItemCatalog") as? [String: String] { catalog.merge(saved) { _, savedValue in savedValue } }
         itemCatalog = catalog
-        itemTypes = UserDefaults.standard.dictionary(forKey: "luckyItemTypes") as? [String: String] ?? [:]
+        if let url = Bundle.main.url(forResource: "ItemCatalogMetadata", withExtension: "json"), let data = try? Data(contentsOf: url), let metadata = try? JSONDecoder().decode([String: BuiltInItemMetadata].self, from: data) {
+            bundledItemMetadata = metadata
+        }
+        var types = bundledItemMetadata.compactMapValues { $0.type.map { String($0) } }
+        if let saved = UserDefaults.standard.dictionary(forKey: "luckyItemTypes") as? [String: String] {
+            // Built-in metadata is authoritative for known Items. Keep saved values
+            // for custom IDs and the built-in IDs which still have no known Type.
+            for (id, type) in saved where bundledItemMetadata[id]?.type == nil {
+                types[id] = type
+            }
+        }
+        itemTypes = types
     }
     private func persist() { do { try writeWorkspace() } catch { errorMessage = error.localizedDescription } }
     private func mutateArray(_ key: String, _ body: (inout JSONValue) -> Void) -> Int { guard var values = player[key]?.arrayValue else { return 0 }; for i in values.indices { body(&values[i]) }; player[key] = .array(values); return values.count }

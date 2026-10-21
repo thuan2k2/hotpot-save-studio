@@ -416,21 +416,33 @@ private struct LuckyRewardCard: View {
     }
 
     var body: some View {
-        StudioCard {
-            VStack(spacing: 0) {
-                LuckyRewardValueRow(title: "Loại", detail: "Mã loại phần thưởng", value: $row.subtitle, numeric: true)
-                    .disabled(!editor.canEditItemType(for: row.identifier))
-                Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
-                LuckyRewardValueRow(title: "ID vật phẩm", detail: "Mã định danh vật phẩm", value: $row.identifier, numeric: true)
-                    .onChange(of: row.identifier) { _, id in
-                        itemName.wrappedValue = editor.itemName(for: id)
-                        row.subtitle = editor.itemType(for: id)
-                    }
-                Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
-                LuckyRewardValueRow(title: "Tên vật phẩm", detail: "Tự điền từ danh mục; có thể sửa khi được phép", value: itemName)
-                    .disabled(!editor.canEditItemName(for: row.identifier))
-                Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
-                LuckyRewardValueRow(title: "Số lượng", detail: "Số vật phẩm nhận được", value: quantity, numeric: true)
+        VStack(alignment: .leading, spacing: 8) {
+            StudioCard {
+                VStack(spacing: 0) {
+                    LuckyRewardValueRow(title: "Loại", detail: "Mã loại phần thưởng", value: $row.subtitle, numeric: true)
+                        .disabled(!editor.canEditItemType(for: row.identifier))
+                    Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
+                    LuckyRewardValueRow(title: "ID vật phẩm", detail: "Mã định danh vật phẩm", value: $row.identifier, numeric: true)
+                        .onChange(of: row.identifier) { _, id in
+                            itemName.wrappedValue = editor.itemName(for: id)
+                            row.subtitle = editor.itemType(for: id)
+                        }
+                    Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
+                    LuckyRewardValueRow(title: "Tên vật phẩm", detail: "Tự điền từ danh mục; có thể sửa khi được phép", value: itemName)
+                        .disabled(!editor.canEditItemName(for: row.identifier))
+                    Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
+                    LuckyRewardValueRow(title: "Số lượng", detail: "Số vật phẩm nhận được", value: quantity, numeric: true)
+                }
+            }
+            if !editor.itemDescription(for: row.identifier).isEmpty || editor.isUsefulItem(for: row.identifier) {
+                HStack(alignment: .top, spacing: 7) {
+                    Image(systemName: editor.isUsefulItem(for: row.identifier) ? "checkmark.seal.fill" : "text.alignleft")
+                        .foregroundStyle(.orange)
+                    Text(editor.isUsefulItem(for: row.identifier) ? "Vật phẩm hữu ích. \(editor.itemDescription(for: row.identifier))" : editor.itemDescription(for: row.identifier))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                .padding(.horizontal, 8)
             }
         }
     }
@@ -573,6 +585,21 @@ private struct ItemCatalogEditorRow: View {
                 Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
                 ItemCatalogValueRow(title: "Loại", detail: entry.allowsTypeEdit ? "Có thể chỉnh khi chưa có tên" : "Đã xác định theo vật phẩm", value: $entry.type, numeric: true)
                     .disabled(!entry.allowsTypeEdit)
+
+                if !entry.description.isEmpty || entry.isUseful {
+                    Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
+                    HStack(alignment: .top, spacing: 8) {
+                        Image(systemName: entry.isUseful ? "checkmark.seal.fill" : "text.alignleft")
+                            .foregroundStyle(.orange)
+                        VStack(alignment: .leading, spacing: 2) {
+                            if entry.isUseful { Text("Vật phẩm hữu ích").font(.caption.weight(.semibold)) }
+                            if !entry.description.isEmpty { Text(entry.description).font(.caption).foregroundStyle(.secondary) }
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 10)
+                }
 
                 if !entry.isBuiltIn {
                     Divider().overlay(Color.primary.opacity(0.14)).padding(.leading, 16)
